@@ -1,0 +1,17 @@
+{
+  "name": "antigravity-animation-skills",
+  "displayName": "Antigravity Animation Skills",
+  "version": "1.0.0",
+  "description": "Local 3D cartoon and Minecraft animation studio for Antigravity: 3D story shorts (three.js + Remotion), word-synced green-screen captions, Minecraft short scripts, and code-driven Minecraft story videos.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "enraidev",
+    "url": "https://github.com/enraidev/antigravity-animation-skills"
+  },
+  "repository": "https://github.com/enraidev/antigravity-animation-skills",
+  "suggestedPrompts": [
+    "Buat video animasi 3D pendek tentang penemuan rem lift pertama",
+    "Make a 3D cartoon story short about the 1831 Broughton bridge collapse",
+    "Bikin video cerita Minecraft 'In this world' berdurasi 2:15 pakai Jalur R"
+  ]
+}

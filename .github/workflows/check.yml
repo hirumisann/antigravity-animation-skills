@@ -1,0 +1,41 @@
+name: check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  syntax:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Install Python test deps (Pillow, numpy) and ffmpeg
+        run: |
+          sudo apt-get update && sudo apt-get install -y ffmpeg fonts-dejavu-core
+          pip install pillow numpy
+      - name: Python syntax
+        run: python -m py_compile $(git ls-files '*.py')
+      - name: JavaScript syntax
+        run: |
+          for f in $(git ls-files '*.mjs' '*.js'); do
+            node --check "$f"
+          done
+      - name: Antigravity skill & plugin validation + captions smoke test
+        run: node tests/validate_repo.mjs
+      - name: Minecraft story pipeline regression tests
+        run: node skills/minecraft-story/tests/run_tests.mjs
+      - name: No personal drive paths or legacy .claude paths
+        run: |
+          if git grep -nE '^[^#/]*["'"'"'][A-Z]:[/\\](Users|animated-shorts|assets-library)' -- '*.py' '*.mjs' '*.js'; then
+            echo "Found a hardcoded personal path"; exit 1
+          fi
+          if git grep -nE '(\.claude/|AskUserQuestion|SendUserFile)' -- skills/ agents/ plugin.json README.md README.id.md CONTRIBUTING.md; then
+            echo "Found unmigrated Claude Code reference"; exit 1
+          fi

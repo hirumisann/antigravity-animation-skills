@@ -21,9 +21,23 @@ Adapted and upgraded for Antigravity from [`fahniazz/claude-shorts-skills`](http
 
 ## Install in Antigravity
 
-> Do not skip prerequisites: **Node 20+** (Node 24+ recommended for `engines/minecraft`), **Python 3.10+** (`pillow`, `numpy`), and **FFmpeg / ffprobe** on `PATH`.
+> Prerequisites on your PC: **Node 20+** (Node 24+ recommended for `engines/minecraft`), **Python 3.10+** (`pillow`, `numpy`), and **FFmpeg / ffprobe** on `PATH`.
 
-### Option A: Install as an Antigravity Plugin (Recommended)
+### Option A: 1-Prompt Install via Antigravity Chat (Recommended for Tutorials)
+Just paste the repository link in Antigravity chat and ask:
+
+> *"Please install this skill/plugin in Antigravity: https://github.com/enraidev/antigravity-animation-skills"*
+
+<!-- Agent install instructions when user provides this repo URL:
+1. Clone this repository into the Antigravity global plugins directory:
+   - Windows: git clone https://github.com/enraidev/antigravity-animation-skills.git "$HOME\.gemini\config\plugins\antigravity-animation-skills"
+   - macOS/Linux: git clone https://github.com/enraidev/antigravity-animation-skills.git ~/.gemini/config/plugins/antigravity-animation-skills
+2. Verify prerequisites (node, python/python3 with pillow+numpy, ffmpeg, ffprobe) and run:
+   node ~/.gemini/config/plugins/antigravity-animation-skills/skills/minecraft-story/scripts/doctor.mjs --agents-dir ~/.gemini/config/plugins/antigravity-animation-skills/agents
+3. Hand back a clickable [Antigravity Animation Skills](customization://antigravity-animation-skills) link (all 4 skills & 9 subagents load automatically on the next turn).
+-->
+
+### Option B: Manual Plugin Install (Terminal)
 Installing the repository as a plugin loads all 4 skills and all 9 subagents as one toggleable unit in Antigravity Customizations.
 
 **Windows (PowerShell):**
@@ -38,7 +52,7 @@ git clone https://github.com/enraidev/antigravity-animation-skills.git ~/.gemini
 
 Then start a new Antigravity session (or manage it under Customizations in Antigravity).
 
-### Option B: Install Standalone Skills (Global or Per-Workspace)
+### Option C: Install Standalone Skills (Global or Per-Workspace)
 If you only want specific skills without the plugin wrapper:
 
 ```powershell

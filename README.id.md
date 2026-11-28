@@ -35,7 +35,14 @@ pip install pillow numpy
 
 ## Cara Pasang ke Antigravity
 
-### Opsi A: Pasang sebagai Plugin Antigravity (Paling Praktis)
+### Opsi A: Pasang Langsung via Chat Antigravity (Tanpa Ketik Terminal)
+Cukup kirim link repo ini ke chat Antigravity:
+
+> *"Tolong pasang skill ini https://github.com/enraidev/antigravity-animation-skills"*
+
+Antigravity akan otomatis meng-clone repo ini ke folder plugin Antigravity, mengecek alat dasar (`node`, `python`, `ffmpeg`), dan seluruh 4 skill + 9 subagent langsung siap dipakai di giliran berikutnya!
+
+### Opsi B: Pasang Manual sebagai Plugin Antigravity (Terminal)
 Semua 4 skill + 9 subagent langsung aktif dalam satu paket yang bisa di-toggle on/off di halaman Customizations Antigravity.
 
 **Windows (PowerShell):**
@@ -48,7 +55,7 @@ git clone https://github.com/enraidev/antigravity-animation-skills.git "$HOME\.g
 git clone https://github.com/enraidev/antigravity-animation-skills.git ~/.gemini/config/plugins/antigravity-animation-skills
 ```
 
-### Opsi B: Pasang Skill Saja (Global atau Per-Project)
+### Opsi C: Pasang Skill Saja (Global atau Per-Project)
 Kalau ingin memasang folder `skills/` saja:
 
 ```powershell

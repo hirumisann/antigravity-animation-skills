@@ -67,6 +67,17 @@ Copy-Item -Recurse -Force antigravity-animation-skills\skills\* .agents\skills\
 
 > Note: When installed standalone without the plugin, `minecraft-story` automatically creates its specialists dynamically using `define_subagent` / `invoke_subagent`.
 
+## How to Call Each Skill in Antigravity
+
+If you already have many skills installed in Antigravity, calling the explicit slash command (or naming the skill) ensures Antigravity activates the exact one you want without ambiguity:
+
+| Skill | Slash / Direct Trigger | Example Prompt |
+|---|---|---|
+| `cartoon-3d-short` | `/cartoon-3d-short` | `/cartoon-3d-short Make a 60s 3D animated short about the first elevator brake.` |
+| `captions` | `/captions` | `/captions Generate green-screen + alpha captions from voice/words.json.` |
+| `minecraft-shorts` | `/minecraft-shorts` | `/minecraft-shorts Write a 30s "What happens if..." EN+ID Minecraft short script.` |
+| `minecraft-story` | `/minecraft-story` | `/minecraft-story Start a new 2:15 "In this town" story project using Path R.` |
+
 ## Quick Start: Create a 3D Animation Project
 
 ### 1. Cartoon 3D Short (`diorama`, `rail`, `court`, `bridge`, `palace`)

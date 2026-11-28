@@ -70,6 +70,17 @@ Copy-Item -Recurse -Force antigravity-animation-skills\skills\* .agents\skills\
 
 > Catatan: Saat dipakai tanpa plugin, `minecraft-story` otomatis membuat subagent spesialis secara dinamis memakai `define_subagent` / `invoke_subagent`.
 
+## Cara Memanggil Tiap Skill di Antigravity
+
+Kalau kamu sudah memasang banyak skill di Antigravity, paling aman panggil langsung pakai `/` (slash command) atau sebut nama skill-nya supaya tidak tertukar dengan skill lain:
+
+| Skill | Perintah Langsung | Contoh Prompt |
+|---|---|---|
+| `cartoon-3d-short` | `/cartoon-3d-short` | `/cartoon-3d-short Buatkan video animasi 3D tentang penemuan rem lift pertama.` |
+| `captions` | `/captions` | `/captions Buatkan caption green screen + alpha dari voice/words.json.` |
+| `minecraft-shorts` | `/minecraft-shorts` | `/minecraft-shorts Buatkan naskah short Minecraft EN+ID formula "what happens if".` |
+| `minecraft-story` | `/minecraft-story` | `/minecraft-story Mulai project video cerita "In this world" 2:15 pakai jalur R.` |
+
 ## Cara Pakai untuk Bikin Video Animasi
 
 ### 1. Project Animasi Kartun 3D (`diorama`, `rail`, `court`, `bridge`, `palace`)

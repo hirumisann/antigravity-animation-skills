@@ -1,6 +1,6 @@
 ---
 name: minecraft-story
-description: Bikin video storytelling animasi Minecraft format "In this world / In this town" (fiktif, wajib 2:15) dari analisa script referensi → script VO → skin karakter → lalu salah satu dari dua jalur render. Jalur R (DEFAULT) = render penuh di Remotion + three.js tanpa membuka game (VO lock → SHOTLIST satu dunia → Wave A build → Wave B keying per section → draft + review → suara → final 2K 60 fps). Jalur P1 = take di game (LAYOUT + lapisan → compile → Scarpet + BBS + ReplayMod). Pakai saat user minta video cerita/animasi Minecraft "in this world/town".
+description: Bikin video storytelling animasi Minecraft format "In this world / In this town" (fiktif, wajib 2:15) dari analisa script referensi → script VO → skin karakter → lalu salah satu dari dua jalur render. Jalur R (DEFAULT) = render penuh di Remotion + three.js tanpa membuka game (VO lock → SHOTLIST satu dunia → Wave A build → Wave B keying per section → draft + review → suara → final 2K 60 fps). Jalur P1 = take di game (LAYOUT + lapisan → compile → Scarpet + BBS + ReplayMod). Pakai saat user minta video cerita/animasi Minecraft "in this world/town" atau memanggil /minecraft-story.
 ---
 
 # Minecraft Story — "In This World / In This Town"

@@ -1,6 +1,6 @@
 ---
 name: captions
-description: Make word-synced captions for a short as a SEPARATE green-screen clip (plus optional ProRes 4444 alpha) for After Effects / CapCut - white uppercase text (with optional yellow key words), black outline, hard drop shadow, 2-3 words at a time, centred low on the frame, kept clear of the YouTube Shorts UI, timed to the narration voice. Use when the user asks for captions, subtitles, "caption greenscreen", "teks ikut suara", or "captions skill" for any short.
+description: Make word-synced captions for a short as a SEPARATE green-screen clip (plus optional ProRes 4444 alpha) for After Effects / CapCut - white uppercase text (with optional yellow key words), black outline, hard drop shadow, 2-3 words at a time, centred low on the frame, kept clear of the YouTube Shorts UI, timed to the narration voice. Use when the user asks for captions, subtitles, "caption greenscreen", "teks ikut suara", "captions skill", or invokes /captions for any short.
 ---
 
 # Captions (green screen, voice-synced, Shorts-safe)

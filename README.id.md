@@ -8,6 +8,14 @@ Kumpulan skill dan plugin untuk **Antigravity** agar PC/laptop kamu bisa jadi st
 
 Diadaptasi, ditingkatkan, dan disesuaikan penuh untuk workflow Antigravity dari [`fahniazz/claude-shorts-skills`](https://github.com/fahniazz/claude-shorts-skills) (lisensi MIT).
 
+## Tutorial & Demo
+
+Tonton video tutorial lengkap dan demonya di YouTube:
+
+[![Tutorial Lengkap Bikin Animasi Motion Graphics Gratis Pakai Antigravity](https://img.youtube.com/vi/DYHSCI5PaA8/maxresdefault.jpg)](https://youtu.be/DYHSCI5PaA8)
+
+> 🎬 **[Tonton di YouTube: Tutorial Lengkap Bikin Animasi Motion Graphics Gratis Pakai Antigravity](https://youtu.be/DYHSCI5PaA8)**
+
 ## Isi Paket
 
 | Komponen | Kegunaan |

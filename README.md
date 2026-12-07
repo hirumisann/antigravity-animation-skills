@@ -8,6 +8,14 @@ An [Antigravity](https://antigravity.google/) plugin and skill suite that turns 
 
 Adapted and upgraded for Antigravity from [`fahniazz/claude-shorts-skills`](https://github.com/fahniazz/claude-shorts-skills) (MIT).
 
+## Tutorial & Demo
+
+Watch the full walkthrough and demo on YouTube:
+
+[![Tutorial Lengkap Bikin Animasi Motion Graphics Gratis Pakai Antigravity](https://img.youtube.com/vi/DYHSCI5PaA8/maxresdefault.jpg)](https://youtu.be/DYHSCI5PaA8)
+
+> 🎬 **[Watch on YouTube: Tutorial Lengkap Bikin Animasi Motion Graphics Gratis Pakai Antigravity](https://youtu.be/DYHSCI5PaA8)**
+
 ## What's included
 
 | Component | What it does |
